@@ -416,12 +416,7 @@ ninja.data = [{
             },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
           title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
-          section: "News",},{id: "projects-project-8",
-          title: 'project 8',
-          description: "an other project with a background image and giscus comments",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/8_project/";
-            },},{id: "projects-cms",
+          section: "News",},{id: "projects-cms",
           title: 'CMS',
           description: "Deploying L1-Trigger pipelines, contributing to the CMS ML Knowledge Group and improving anomaly detection",
           section: "Projects",handler: () => {
@@ -438,9 +433,14 @@ ninja.data = [{
               window.location.href = "/projects/mu3e/";
             },},{id: "projects-musip",
           title: 'MuSiP',
-          description: "Advanced muon spin spectroscopy with high lateral resolution using Si pixel detectors",
+          description: "Next-generation Muon Spin Spectroscopy (μSR) with sub-millimeter spatial resolution using high-precision silicon pixel tracking.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/musip/";
+            },},{id: "projects-qkerasv3",
+          title: 'QKerasV3',
+          description: "Bringing Next-Gen Quantization-Aware Training to Keras 3 for multi-backend edge deployment.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/qkerasv3/";
             },},{
         id: 'social-email',
         title: 'email',
