@@ -473,14 +473,29 @@ ninja.data = [{
               window.location.href = "/projects/mu3e/";
             },},{id: "projects-musip",
           title: 'MuSiP',
-          description: "Next-generation Muon Spin Spectroscopy (μSR) with sub-millimeter spatial resolution using high-precision silicon pixel tracking.",
+          description: "Muon-spin spectroscopy (μSR) with sub-millimetre lateral resolution using silicon pixel detectors.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/musip/";
+            },},{id: "projects-pioneer",
+          title: 'PIONEER',
+          description: "A next-generation rare pion decay experiment at PSI, testing lepton flavour universality and CKM unitarity.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/pioneer/";
             },},{id: "projects-qkerasv3",
           title: 'QKerasV3',
-          description: "Bringing Next-Gen Quantization-Aware Training to Keras 3 for multi-backend edge deployment.",
+          description: "Quantization-aware training for Keras 3 on the JAX, PyTorch and TensorFlow backends.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/qkerasv3/";
+            },},{id: "projects-qlearn",
+          title: 'qlearn',
+          description: "Quantization-aware scikit-learn models with bit-exact C, HLS and VHDL export and a hardware-aware AutoML search.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/qlearn/";
+            },},{id: "projects-qonnx",
+          title: 'QONNX',
+          description: "Arbitrary-precision quantized neural networks in ONNX.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/qonnx/";
             },},{
         id: 'social-email',
         title: 'email',
